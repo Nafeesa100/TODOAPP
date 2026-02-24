@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import TaskCard from "../components/TaskCard";
+import TaskCard from "../components/taskCard";
 
 export default function Completed({ tasks }) {
     const done = tasks.filter(t => t.completed);

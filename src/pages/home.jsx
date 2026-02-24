@@ -1,6 +1,6 @@
 import { Link, useNavigate } from "react-router-dom";
-import TaskCard from "../components/TaskCard";
-import Navbar from "../components/Navbar";
+import TaskCard from "../components/taskCard";
+import Navbar from "../components/navbar";
 
 export default function Home({ tasks, setTasks }) {
     const navigate = useNavigate();
